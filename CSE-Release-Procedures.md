@@ -1,5 +1,3 @@
-# CSE Release Procedures
-
 * Retain current 0.xxx version number sequence for now. Probably adopt semantic versioning after 1.0 release.
 * Each released version distributed via SVN or otherwise will have a unique version number and will have a corresponding GitHub release.
 * A release can be built based on any GitHub branch, but it must be tagged and a full release assembled in GitHub.
